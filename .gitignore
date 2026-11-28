@@ -1,0 +1,25 @@
+# --- Secrets / configuration locale (ne jamais versionner) ---
+backend/config.php
+.env
+*.env
+
+# --- Fichiers déposés par les utilisateurs ---
+backend/storage/uploads/*
+!backend/storage/uploads/.gitkeep
+
+# --- Flutter / Dart ---
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins-dependencies
+mobile/android/local.properties
+mobile/android/.gradle/
+mobile/android/app/debug/
+mobile/android/app/profile/
+mobile/android/app/release/
+*.iml
+.idea/
+
+# --- Système ---
+.DS_Store
+Thumbs.db
+*.log
