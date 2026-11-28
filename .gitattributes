@@ -1,0 +1,11 @@
+# Fichiers binaires : aucune conversion de fin de ligne
+*.pdf  binary
+*.png  binary
+*.jpg  binary
+*.ttf  binary
+*.docx binary
+*.xlsx binary
+
+# Scripts Unix
+gradlew text eol=lf
+*.sh    text eol=lf
