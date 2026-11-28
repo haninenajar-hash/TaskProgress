@@ -76,14 +76,14 @@ class _HomeShellState extends State<HomeShell> {
     );
     final destinations = _isManager
         ? const [
-            NavigationDestination(icon: Icon(Icons.space_dashboard_outlined), label: 'Tableau de bord'),
+            NavigationDestination(icon: Icon(Icons.space_dashboard_outlined), label: 'Accueil'),
             NavigationDestination(icon: Icon(Icons.folder_outlined), label: 'Projets'),
             NavigationDestination(icon: Icon(Icons.checklist), label: 'Tâches'),
             NavigationDestination(icon: Icon(Icons.fact_check_outlined), label: 'Validation'),
             NavigationDestination(icon: Icon(Icons.group_outlined), label: 'Équipe'),
           ]
         : [
-            const NavigationDestination(icon: Icon(Icons.space_dashboard_outlined), label: 'Tableau de bord'),
+            const NavigationDestination(icon: Icon(Icons.space_dashboard_outlined), label: 'Accueil'),
             const NavigationDestination(icon: Icon(Icons.folder_outlined), label: 'Projets'),
             const NavigationDestination(icon: Icon(Icons.checklist), label: 'Mes tâches'),
             NavigationDestination(icon: badge, label: 'Notifications'),

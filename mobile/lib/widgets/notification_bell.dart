@@ -32,6 +32,16 @@ class _NotificationBellState extends State<NotificationBell> {
 
   @override
   Widget build(BuildContext context) {
+    // Libellé explicite pour les lecteurs d'écran (sinon seul le chiffre du badge est annoncé).
+    return Semantics(
+      button: true,
+      label: _unread > 0 ? 'Notifications, $_unread non lues' : 'Notifications',
+      excludeSemantics: true,
+      child: _button(context),
+    );
+  }
+
+  Widget _button(BuildContext context) {
     return IconButton(
       tooltip: 'Notifications',
       icon: Badge(
