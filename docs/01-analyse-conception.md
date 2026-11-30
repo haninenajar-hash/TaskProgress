@@ -64,6 +64,25 @@ Document de cadrage rédigé avant l'implémentation. Il sert de référence pou
 
 **Écartés** : Node/Express (non enseigné, dépendances npm à télécharger), Firebase (pas SQL), SQLite seul (pas de partage manager/employé), connexion directe Flutter → MySQL (identifiants exposés, interdit), bibliothèques de graphiques et de state management (Provider, Bloc, Riverpod — non enseignés ; `setState` suffit).
 
+### Évolution : application Android native en Kotlin
+
+Après la première version (Flutter), le client mobile a été **réécrit en Kotlin** (dossier `mobile-kotlin/`),
+à la demande, pour coller à la partie Android du cours (TP2, TP3). **L'API PHP et la base MariaDB sont
+inchangées** : PHP et SQL restent nécessaires côté serveur, car une application mobile ne doit jamais se
+connecter directement à la base (les identifiants seraient dans l'APK). La version Flutter est conservée.
+
+| Besoin | Kotlin (`mobile-kotlin/`) | Notion du cours |
+|---|---|---|
+| Écrans et navigation | une `Activity` + un layout XML par écran, `Intent` / `putExtra`, onglets `BottomNavigationView` | TP2, TP3 |
+| Listes | `ListView` + `ArrayAdapter` personnalisés | TP2 |
+| Session, « Se souvenir de moi » | `SharedPreferences` (jeton de session, e-mail — jamais le mot de passe) | TP3 |
+| Appels à l'API | `HttpURLConnection` dans un thread d'arrière-plan, résultat renvoyé sur le fil principal | Client/Serveur |
+| JSON | `org.json` (`JSONObject`, `JSONArray`) | séance JSON |
+| Dépôt / ouverture de fichiers | sélecteur système (`OpenDocument`), `FileProvider` + `ACTION_VIEW` | — |
+
+Aucune bibliothèque réseau externe (Retrofit, OkHttp) ni d'architecture avancée (ViewModel, coroutines, Compose)
+n'est utilisée, pour rester au niveau des TP.
+
 ---
 
 ## 3. Architecture proposée

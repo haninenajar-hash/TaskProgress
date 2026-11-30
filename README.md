@@ -5,19 +5,26 @@ créent les projets, attribuent les tâches, suivent l'avancement et valident le
 consultent leurs missions, mettent à jour leur travail, déposent leurs fichiers et reçoivent les retours.
 
 Projet réalisé dans le cadre du module **Programmation mobile** (L3 GTIC, ISET'COM), en cohérence avec
-les notions du cours : Flutter (widgets, `Navigator`, `ListView`, `setState`), `shared_preferences`,
-API REST `http` + JSON, et côté serveur PHP + base relationnelle (Atelier Client/Serveur).
+les notions du cours : Android natif en Kotlin (Activities + layouts XML, `Intent`/`putExtra`, `ListView` +
+`ArrayAdapter`, `SharedPreferences`, JSON), Flutter, et côté serveur PHP + base relationnelle (Atelier Client/Serveur).
+
+L'application mobile existe en **deux versions qui utilisent la même API et la même base** :
+
+- **`mobile-kotlin/`** — application **Android native en Kotlin** (version principale) ;
+- **`mobile/`** — la version **Flutter** d'origine, conservée.
 
 ## Architecture
 
 ```
-Application Flutter ──HTTP/JSON (jeton Bearer)──▶ API REST PHP ──PDO (requêtes préparées)──▶ MariaDB/MySQL
-   mobile/                                          backend/                                    database/
+Application Kotlin (mobile-kotlin/) ─┐
+                                     ├─HTTP/JSON (jeton Bearer)─▶ API REST PHP ─PDO (requêtes préparées)─▶ MariaDB/MySQL
+Application Flutter (mobile/) ───────┘                              backend/                               database/
 ```
 
 | Couche | Technologie | Dossier |
 |---|---|---|
-| Application mobile | Flutter 3.50 / Dart 3.14 | `mobile/` |
+| Application mobile (principale) | Kotlin, Android SDK 37 (min. Android 10), Material 3, `HttpURLConnection` + `org.json` | `mobile-kotlin/` |
+| Application mobile (Flutter) | Flutter 3.50 / Dart 3.14 | `mobile/` |
 | API REST | PHP 7.4 sans framework (routeur, contrôleurs, PDO) | `backend/` |
 | Base de données | MariaDB 10.4 / MySQL (XAMPP) | `database/` |
 
@@ -28,13 +35,15 @@ l'authentification et les autorisations de chaque requête. Voir [docs/01-analys
 TaskProgress/
 ├── database/      scripts SQL (création, schéma, données de démonstration, requêtes) + fichiers de démo
 ├── backend/       public/index.php (routeur), lib/ (PDO, auth, validation), controllers/, tests/, storage/
-├── mobile/        lib/ : screens/, widgets/, services/, models/, theme/, utils/ ; test/
-└── docs/          analyse, installation, base de données, API, fonctionnalités, comptes de test
+├── mobile-kotlin/ app/src/main : java/…/app (une Activity par écran), data/ (API, session, modèles), ui/ ; res/ (layouts XML)
+├── mobile/        version Flutter — lib/ : screens/, widgets/, services/, models/, theme/, utils/ ; test/
+└── docs/          analyse, installation, base de données, API, fonctionnalités, comptes de test, captures
 ```
 
 ## Démarrage rapide
 
-Prérequis : XAMPP (PHP 7.4+, MariaDB), Flutter 3.50+, Android SDK avec NDK 28.2, un émulateur Android.
+Prérequis : XAMPP (PHP 7.4+, MariaDB), Android Studio (SDK 37) avec un émulateur Android
+(et Flutter 3.50+ avec le NDK 28.2 uniquement pour la version Flutter).
 
 ```bash
 # 1. Base de données (remplacer d'abord 'change_me_local' dans 01_create_database.sql)
@@ -47,9 +56,16 @@ copy backend\config.example.php backend\config.php      # puis renseigner le mot
 copy database\demo_files\*.pdf backend\storage\uploads\
 cd backend && php -S 127.0.0.1:8000 -t public public/index.php
 
-# 3. Application (dans un autre terminal, émulateur démarré)
+# 3. Application Kotlin (émulateur démarré) : ouvrir mobile-kotlin/ dans Android Studio puis Run,
+#    ou en ligne de commande :
+cd mobile-kotlin && gradlew installDebug
+
+# 3 bis. Version Flutter
 cd mobile && flutter pub get && flutter run
 ```
+
+Au premier lancement sous Android 17, l'application Kotlin demande l'autorisation d'accéder au **réseau local**
+(nécessaire pour joindre l'API sur le PC) : répondre *Autoriser*.
 
 Guide détaillé : [docs/installation.md](docs/installation.md).
 
@@ -84,31 +100,36 @@ modèle de données : [docs/base-de-donnees.md](docs/base-de-donnees.md).
 - Requêtes préparées PDO (protection contre l'injection SQL), validation de toutes les entrées côté serveur.
 - Compte MySQL applicatif limité à la base `taskprogress` ; identifiants dans `backend/config.php` (non versionné).
 - Fichiers : extension et type réel contrôlés, nom de stockage aléatoire, dossier non public, téléchargement après contrôle d'accès.
-- HTTP non chiffré autorisé uniquement dans la version *debug* de l'application (API locale de développement).
+- HTTP non chiffré autorisé uniquement dans la version *debug* des applications (API locale de développement).
+- L'application mobile ne contient aucun identifiant de base de données : elle ne connaît que l'adresse de l'API ; le jeton de session est conservé dans les `SharedPreferences` (Kotlin) / `shared_preferences` (Flutter), jamais le mot de passe.
 
 ## Tests
 
 | Commande | Résultat |
 |---|---|
 | `php backend/tests/api_test.php` | 78 vérifications : 5 scénarios métier de bout en bout, autorisations, CRUD, dashboards comparés à la base |
-| `flutter analyze` (dans `mobile/`) | aucun problème |
-| `flutter test` (dans `mobile/`) | modèles, mise en forme, écran de connexion, ligne de tâche |
+| `gradlew testDebugUnitTest` (dans `mobile-kotlin/`) | tests unitaires Kotlin : dates, échéances, tailles de fichiers, libellés, mot de passe |
+| `flutter analyze` / `flutter test` (dans `mobile/`) | version Flutter : aucun problème ; modèles, mise en forme, widgets |
 
-Les scénarios ont également été joués sur l'émulateur Android (captures dans `docs/captures/`).
+Les 5 scénarios ont aussi été joués **dans l'application Kotlin sur l'émulateur Android** (Android 17),
+avec vérification de chaque étape dans MySQL : création projet + tâche par le manager → mise à jour et dépôt
+d'un livrable par l'employé → demande de correction → nouvelle version validée (tâche terminée à 100 %) →
+dashboards manager et employé identiques aux requêtes SQL. Détail : [docs/installation.md](docs/installation.md#7-tests-de-bout-en-bout-application-kotlin).
 
-## Captures (émulateur Android, données réelles de l'API)
+## Captures — application Kotlin (émulateur Android, données réelles de l'API)
 
 | Connexion | Dashboard manager | Dashboard employé | Détail d'une tâche |
 |---|---|---|---|
-| ![](docs/captures/01_connexion.png) | ![](docs/captures/02_dashboard_manager.png) | ![](docs/captures/06_dashboard_employe.png) | ![](docs/captures/15_tache_a_corriger.png) |
+| ![](docs/captures-kotlin/01_connexion.png) | ![](docs/captures-kotlin/19_dashboard_manager_apres.png) | ![](docs/captures-kotlin/20_dashboard_employe_apres.png) | ![](docs/captures-kotlin/17_depot_v2.png) |
 
 | Dépôt de livrable | Examen du livrable | Notifications | Équipe |
 |---|---|---|---|
-| ![](docs/captures/10_depot_livrable.png) | ![](docs/captures/12_examen_livrable.png) | ![](docs/captures/13_notifications_employe.png) | ![](docs/captures/18_equipe.png) |
+| ![](docs/captures-kotlin/10_depot_livrable.png) | ![](docs/captures-kotlin/18_validation_v2.png) | ![](docs/captures-kotlin/16_notifications_employe.png) | ![](docs/captures-kotlin/24_equipe.png) |
 
-Toutes les captures : [docs/captures/](docs/captures/).
+Toutes les captures : [docs/captures-kotlin/](docs/captures-kotlin/) (Kotlin) et [docs/captures/](docs/captures/) (Flutter).
 
 ## Dépendances
 
-- **Mobile** : `http`, `shared_preferences`, `file_picker`, `path_provider`, `open_filex`, `flutter_localizations` (SDK) ; police IBM Plex Sans (OFL).
+- **Kotlin** : AndroidX (`appcompat`, `core-ktx`, `activity-ktx`, `constraintlayout`) et Material Components ; réseau avec `HttpURLConnection` et JSON avec `org.json` (inclus dans Android) ; police IBM Plex Sans (OFL).
+- **Flutter** : `http`, `shared_preferences`, `file_picker`, `path_provider`, `open_filex`, `flutter_localizations` (SDK) ; police IBM Plex Sans (OFL).
 - **Backend** : aucune dépendance externe (extensions PHP `pdo_mysql`, `fileinfo`, `mbstring`, `openssl`).
