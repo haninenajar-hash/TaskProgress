@@ -90,6 +90,8 @@ Mot de passe commun : `Demo2026!` — **réservés aux tests**, détails dans [d
 - **Dashboards** calculés en SQL sur les données réelles (aucun chiffre fictif).
 - **Gestion des comptes et des rôles**, profil, historique d'activité, paramètres (serveur, mot de passe).
 
+Présentation « mise en situation professionnelle » : [docs/portfolio-mise-en-situation.md](docs/portfolio-mise-en-situation.md).
+
 Liste complète des écrans : [docs/fonctionnalites.md](docs/fonctionnalites.md) — API : [docs/api.md](docs/api.md) —
 modèle de données : [docs/base-de-donnees.md](docs/base-de-donnees.md).
 
