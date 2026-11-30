@@ -28,10 +28,10 @@ fun TextView.asTag(label: String, colorRes: Int) {
     setTextColor(c)
     textSize = 11.5f
     setTypeface(typeface, android.graphics.Typeface.BOLD)
-    setPadding(context.dp(7), context.dp(3), context.dp(8), context.dp(3))
+    setPadding(context.dp(9), context.dp(4), context.dp(11), context.dp(4))
     background = GradientDrawable().apply {
-        cornerRadius = context.dp(3).toFloat()
-        setColor((c and 0x00FFFFFF) or 0x1A000000)
+        cornerRadius = context.dp(12).toFloat()
+        setColor((c and 0x00FFFFFF) or 0x1F000000)
     }
 }
 
@@ -192,20 +192,23 @@ fun LinearLayout.addInfo(label: String, value: String, valueColor: Int? = null) 
     addView(row)
 }
 
-/** Grille d'indicateurs séparés par des traits fins (pas de cartes). */
+/** Grille d'indicateurs : une petite carte par valeur. */
 data class Stat(val label: String, val value: String, val colorRes: Int? = null, val onClick: (() -> Unit)? = null)
 
 fun LinearLayout.fillStats(stats: List<Stat>, columns: Int) {
     removeAllViews()
+    background = null
+    setPadding(0, 0, 0, 0)
     stats.chunked(columns).forEachIndexed { rowIndex, rowStats ->
-        if (rowIndex > 0) addView(divider(context))
-        val row = LinearLayout(context).apply { orientation = LinearLayout.HORIZONTAL }
+        val row = LinearLayout(context).apply {
+            orientation = LinearLayout.HORIZONTAL
+            layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)
+                .apply { if (rowIndex > 0) topMargin = context.dp(10) }
+        }
         rowStats.forEachIndexed { i, stat ->
-            if (i > 0) row.addView(View(context).apply {
-                layoutParams = LinearLayout.LayoutParams(1, ViewGroup.LayoutParams.MATCH_PARENT)
-                setBackgroundColor(context.color(R.color.line))
-            })
             val cell = inflate(row, R.layout.view_stat)
+            cell.setBackgroundResource(R.drawable.bg_card_ripple)
+            if (i > 0) (cell.layoutParams as LinearLayout.LayoutParams).marginStart = context.dp(10)
             cell.findViewById<TextView>(R.id.stat_value).apply {
                 text = stat.value
                 setTextColor(context.color(stat.colorRes ?: R.color.ink))

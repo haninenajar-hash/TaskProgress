@@ -18,6 +18,8 @@ class SplashActivity : BaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_splash)
+        androidx.core.view.WindowCompat.getInsetsController(window, window.decorView).isAppearanceLightStatusBars = false
+        androidx.core.view.WindowCompat.getInsetsController(window, window.decorView).isAppearanceLightNavigationBars = false
         findViewById<Button>(R.id.splash_retry).setOnClickListener { start() }
         findViewById<Button>(R.id.splash_settings).setOnClickListener {
             startActivity(Intent(this, SettingsActivity::class.java))

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Carte d'avancement posée sur l'en-tête sombre -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/header_card" />
+    <corners android:radius="18dp" />
+</shape>

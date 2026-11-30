@@ -16,6 +16,7 @@ import com.taskprogress.app.ui.addPanel
 import com.taskprogress.app.ui.addSection
 import com.taskprogress.app.ui.asTag
 import com.taskprogress.app.ui.bindHistory
+import com.taskprogress.app.ui.color
 import com.taskprogress.app.ui.dp
 import com.taskprogress.app.ui.fillRows
 import com.taskprogress.app.ui.fillStats
@@ -42,6 +43,9 @@ class ProfileActivity : BaseActivity() {
             findViewById<View>(R.id.bottom_nav_container).visibility = View.VISIBLE
             setupBottomNav(R.id.nav_profile)
         }
+        // En-tête sombre : la marge du bas va à la barre d'onglets (employé) ou à la zone défilante (manager)
+        darkSystemBars(findViewById(if (isManager) R.id.scroll_area else R.id.bottom_nav_container), toolbar)
+        whiteToolbarIcons(toolbar)
     }
 
     override fun onResume() {
@@ -71,9 +75,19 @@ class ProfileActivity : BaseActivity() {
         head.findViewById<TextView>(R.id.profile_initials).text = user.initials
         head.findViewById<TextView>(R.id.profile_name).text = user.fullName
         head.findViewById<TextView>(R.id.profile_email).text = user.email
-        head.findViewById<TextView>(R.id.profile_role).asTag(user.roleLabel, if (user.isManager) R.color.accent else R.color.status_in_progress)
+        head.findViewById<TextView>(R.id.profile_role).apply {
+            text = user.roleLabel
+            setTextColor(color(R.color.abyss))
+            textSize = 12f
+            setTypeface(typeface, android.graphics.Typeface.BOLD)
+            setPadding(dp(12), dp(4), dp(12), dp(4))
+            background = android.graphics.drawable.GradientDrawable().apply {
+                cornerRadius = dp(12).toFloat()
+                setColor(color(R.color.lagoon))
+            }
+        }
         content.addView(head)
-        val info = content.addPanel()
+        val info = content.addPanel().apply { (layoutParams as LinearLayout.LayoutParams).topMargin = dp(16) }
         info.addInfo("Fonction", user.jobTitle.ifEmpty { "—" })
         info.addInfo("Département", user.department.ifEmpty { "—" })
         info.addInfo("Membre depuis", formatDate(user.createdAt?.toLocalDate()))

@@ -6,6 +6,10 @@ import android.content.pm.PackageManager
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
+import android.view.ViewGroup
+import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.WindowCompat
+import androidx.core.view.ViewCompat
 import android.view.View
 import android.widget.Button
 import android.widget.TextView
@@ -53,6 +57,41 @@ abstract class BaseActivity : AppCompatActivity() {
             toolbar.setNavigationOnClickListener { finish() }
         }
         return toolbar
+    }
+
+    /**
+     * En-tête sombre (couleur « abysse ») prolongé sous la barre d'état, icônes système claires.
+     * La marge système du bas est appliquée à [bottom], qui garde un fond clair (barre d'onglets, formulaire…).
+     */
+    protected fun darkSystemBars(bottom: View, toolbar: MaterialToolbar? = null) {
+        val root = findViewById<ViewGroup>(android.R.id.content).getChildAt(0)
+        root.fitsSystemWindows = false
+        root.setBackgroundColor(color(R.color.abyss))
+        WindowCompat.getInsetsController(window, window.decorView).isAppearanceLightStatusBars = false
+        val bottomPadding = bottom.paddingBottom
+        ViewCompat.setOnApplyWindowInsetsListener(root) { view, insets ->
+            val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.ime())
+            view.setPadding(0, bars.top, 0, 0)
+            bottom.setPadding(bottom.paddingLeft, bottom.paddingTop, bottom.paddingRight, bottomPadding + bars.bottom)
+            insets
+        }
+        root.requestApplyInsets()
+        toolbar?.let {
+            it.setBackgroundColor(color(R.color.abyss))
+            it.setTitleTextColor(color(R.color.white))
+            it.navigationIcon?.setTint(color(R.color.white))
+            it.overflowIcon?.setTint(color(R.color.white))
+            findViewById<View>(R.id.toolbar_divider)?.visibility = View.GONE
+        }
+    }
+
+    /** Teinte en blanc les icônes ajoutées à une barre du haut sombre. */
+    protected fun whiteToolbarIcons(toolbar: MaterialToolbar) {
+        for (i in 0 until toolbar.menu.size()) {
+            val item = toolbar.menu.getItem(i)
+            item.icon?.mutate()?.setTint(color(R.color.white))
+            item.actionView?.findViewById<android.widget.ImageView>(R.id.bell_icon)?.setColorFilter(color(R.color.white))
+        }
     }
 
     /** Ajoute la cloche des notifications (manager) avec le nombre de non-lues. */

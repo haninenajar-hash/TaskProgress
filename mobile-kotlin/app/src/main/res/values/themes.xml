@@ -4,8 +4,14 @@
         <item name="colorOnPrimary">@color/white</item>
         <item name="colorPrimaryContainer">@color/accent_soft</item>
         <item name="colorOnPrimaryContainer">@color/accent</item>
-        <item name="colorSecondaryContainer">@color/accent_soft</item>
-        <item name="colorOnSecondaryContainer">@color/accent</item>
+        <item name="colorSecondary">@color/ocean</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorTertiary">@color/abyss</item>
+        <item name="colorOnTertiary">@color/white</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="colorControlActivated">@color/accent</item>
+        <item name="colorSecondaryContainer">@color/lagoon_soft</item>
+        <item name="colorOnSecondaryContainer">@color/abyss</item>
         <item name="colorSurface">@color/surface</item>
         <item name="colorSurfaceContainer">@color/surface</item>
         <item name="colorSurfaceContainerHigh">@color/surface</item>
@@ -32,8 +38,8 @@
     </style>
 
     <style name="Button.TaskProgress" parent="Widget.Material3.Button">
-        <item name="cornerRadius">4dp</item>
-        <item name="android:minHeight">48dp</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:minHeight">52dp</item>
         <item name="android:textAllCaps">false</item>
         <item name="android:textSize">14sp</item>
         <item name="android:textStyle">bold</item>
@@ -42,29 +48,31 @@
     </style>
 
     <style name="Button.TaskProgress.Outlined" parent="Widget.Material3.Button.OutlinedButton">
-        <item name="cornerRadius">4dp</item>
-        <item name="android:minHeight">48dp</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:minHeight">52dp</item>
         <item name="android:textAllCaps">false</item>
         <item name="android:textStyle">bold</item>
-        <item name="android:textColor">@color/ink</item>
-        <item name="strokeColor">@color/line_strong</item>
+        <item name="android:textColor">@color/accent</item>
+        <item name="strokeColor">@color/line</item>
         <item name="android:insetTop">0dp</item>
         <item name="android:insetBottom">0dp</item>
     </style>
 
     <style name="Button.TaskProgress.Text" parent="Widget.Material3.Button.TextButton">
-        <item name="cornerRadius">4dp</item>
+        <item name="android:textColor">@color/accent</item>
+        <item name="cornerRadius">14dp</item>
         <item name="android:textAllCaps">false</item>
         <item name="android:textStyle">bold</item>
     </style>
 
-    <style name="Input.TaskProgress" parent="Widget.Material3.TextInputLayout.OutlinedBox.Dense">
-        <item name="boxCornerRadiusTopStart">4dp</item>
-        <item name="boxCornerRadiusTopEnd">4dp</item>
-        <item name="boxCornerRadiusBottomStart">4dp</item>
-        <item name="boxCornerRadiusBottomEnd">4dp</item>
+    <style name="Input.TaskProgress" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
         <item name="boxStrokeColor">@color/accent</item>
         <item name="boxBackgroundColor">@color/surface</item>
+        <item name="hintTextColor">@color/accent</item>
     </style>
 
     <style name="Toolbar.TaskProgress" parent="Widget.Material3.Toolbar">
@@ -77,18 +85,22 @@
     </style>
 
     <style name="NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
-        <item name="shapeAppearance">@style/Shape.Small</item>
-        <item name="android:color">@color/accent_soft</item>
+        <item name="shapeAppearance">@style/Shape.Pill</item>
+        <item name="android:color">@color/lagoon_soft</item>
     </style>
 
     <style name="Shape.Small" parent="">
-        <item name="cornerSize">6dp</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="Shape.Pill" parent="">
+        <item name="cornerSize">50%</item>
     </style>
 
     <!-- Textes (style parent vide pour les styles « Text.* ») -->
     <style name="Text" parent="" />
     <style name="Text.ToolbarTitle" parent="TextAppearance.Material3.TitleLarge">
-        <item name="android:textSize">17sp</item>
+        <item name="android:textSize">20sp</item>
         <item name="android:textStyle">bold</item>
         <item name="android:textColor">@color/ink</item>
     </style>
@@ -103,7 +115,7 @@
         <item name="android:textColor">@color/ink</item>
     </style>
     <style name="Text.ItemTitle">
-        <item name="android:textSize">14sp</item>
+        <item name="android:textSize">15sp</item>
         <item name="android:textStyle">bold</item>
         <item name="android:textColor">@color/ink</item>
     </style>
@@ -117,10 +129,15 @@
         <item name="android:textColor">@color/ink_secondary</item>
     </style>
     <style name="Text.Section">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ink</item>
+    </style>
+    <style name="Text.Overline">
         <item name="android:textSize">11sp</item>
         <item name="android:textStyle">bold</item>
-        <item name="android:textColor">@color/ink_tertiary</item>
-        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textColor">@color/ink_secondary</item>
+        <item name="android:letterSpacing">0.06</item>
         <item name="android:textAllCaps">true</item>
     </style>
     <style name="Text.StatValue">
@@ -144,8 +161,8 @@
         <item name="android:layout_height">wrap_content</item>
         <item name="android:paddingStart">16dp</item>
         <item name="android:paddingEnd">16dp</item>
-        <item name="android:paddingTop">22dp</item>
-        <item name="android:paddingBottom">8dp</item>
+        <item name="android:paddingTop">24dp</item>
+        <item name="android:paddingBottom">10dp</item>
     </style>
     <style name="Divider">
         <item name="android:layout_width">match_parent</item>

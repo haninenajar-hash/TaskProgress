@@ -9,6 +9,7 @@ import android.widget.ListView
 import android.widget.TextView
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.button.MaterialButtonToggleGroup
+import androidx.core.content.ContextCompat
 import com.google.android.material.chip.Chip
 import com.google.android.material.chip.ChipGroup
 import com.google.android.material.textfield.TextInputLayout
@@ -51,6 +52,10 @@ abstract class ListScreen : BaseActivity() {
                 text = label
                 tag = key
                 layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
+                backgroundTintList = ContextCompat.getColorStateList(context, R.color.selection_bg)
+                setTextColor(ContextCompat.getColorStateList(context, R.color.selection_text))
+                strokeColor = ContextCompat.getColorStateList(context, R.color.line)
+                cornerRadius = dp(22)
             }
             group.addView(button)
             if (key == selected) group.check(button.id)
@@ -75,7 +80,11 @@ abstract class ListScreen : BaseActivity() {
                 tag = key
                 isCheckable = true
                 isCheckedIconVisible = false
-                shapeAppearanceModel = shapeAppearanceModel.withCornerSize(dp(4).toFloat())
+                shapeAppearanceModel = shapeAppearanceModel.withCornerSize(dp(18).toFloat())
+                chipBackgroundColor = ContextCompat.getColorStateList(context, R.color.selection_bg)
+                setTextColor(ContextCompat.getColorStateList(context, R.color.selection_text))
+                chipStrokeColor = ContextCompat.getColorStateList(context, R.color.line)
+                chipStrokeWidth = dp(1).toFloat()
                 setEnsureMinTouchTargetSize(false)
             }
             group.addView(chip)

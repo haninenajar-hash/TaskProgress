@@ -7,6 +7,7 @@ import android.view.View
 import android.widget.LinearLayout
 import android.widget.TextView
 import com.google.android.material.appbar.MaterialToolbar
+import com.google.android.material.progressindicator.CircularProgressIndicator
 import com.taskprogress.app.data.Api
 import com.taskprogress.app.data.HistoryEntry
 import com.taskprogress.app.data.Session
@@ -20,7 +21,6 @@ import com.taskprogress.app.ui.Stat
 import com.taskprogress.app.ui.TASK_STATUSES
 import com.taskprogress.app.ui.addPanel
 import com.taskprogress.app.ui.addSection
-import com.taskprogress.app.ui.addText
 import com.taskprogress.app.ui.bindHistory
 import com.taskprogress.app.ui.bindItem
 import com.taskprogress.app.ui.bindMeter
@@ -32,7 +32,6 @@ import com.taskprogress.app.ui.fillStats
 import com.taskprogress.app.ui.formatDate
 import com.taskprogress.app.ui.formatLongToday
 import com.taskprogress.app.ui.inflate
-import com.taskprogress.app.ui.setProgress
 import com.taskprogress.app.ui.statusColor
 import com.taskprogress.app.ui.statusLabel
 import com.taskprogress.app.ui.timeAgo
@@ -48,7 +47,7 @@ class DashboardActivity : BaseActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_scroll)
         content = findViewById(R.id.content)
-        toolbar = setupToolbar("Tableau de bord", back = false)
+        toolbar = setupToolbar("", back = false)
         if (isManager) {
             addNotificationBell(toolbar)
             toolbar.menu.add("Mon profil").apply {
@@ -57,8 +56,13 @@ class DashboardActivity : BaseActivity() {
                 setOnMenuItemClickListener { startActivity(Intent(this@DashboardActivity, ProfileActivity::class.java)); true }
             }
         }
-        findViewById<View>(R.id.bottom_nav_container).visibility = View.VISIBLE
+        val nav = findViewById<View>(R.id.bottom_nav_container)
+        nav.visibility = View.VISIBLE
         setupBottomNav(R.id.nav_home)
+        darkSystemBars(nav, toolbar)
+        whiteToolbarIcons(toolbar)
+        // Employé : aucune action dans la barre du haut, l'en-tête sombre suffit
+        if (!isManager) toolbar.visibility = View.GONE
     }
 
     override fun onResume() {
@@ -78,17 +82,22 @@ class DashboardActivity : BaseActivity() {
         }
     }
 
-    private fun greeting(subtitle: String) {
-        val block = LinearLayout(this).apply {
-            orientation = LinearLayout.VERTICAL
-            setPadding(dp(16), dp(20), dp(16), dp(16))
-        }
-        block.addView(TextView(this).apply {
-            text = "Bonjour, ${Session.user?.firstName ?: ""}"
-            setTextAppearance(R.style.Text_Headline)
-        })
-        block.addText(subtitle, styleSmall = true)
-        content.addView(block)
+    /** En-tête sombre : date, salutation et carte d'avancement avec anneau. */
+    private fun header(progress: Int, title: String, line1: String, line2: String) {
+        val head = inflate(content, R.layout.view_dashboard_header)
+        head.findViewById<TextView>(R.id.header_date).text = formatLongToday()
+        head.findViewById<TextView>(R.id.header_title).text = "Bonjour, ${Session.user?.firstName ?: ""}"
+        head.findViewById<CircularProgressIndicator>(R.id.hero_progress).setProgressCompat(progress.coerceIn(0, 100), false)
+        head.findViewById<TextView>(R.id.hero_percent).text = "$progress %"
+        head.findViewById<TextView>(R.id.hero_title).text = title
+        head.findViewById<TextView>(R.id.hero_line1).text = line1
+        head.findViewById<TextView>(R.id.hero_line2).text = line2
+        content.addView(head)
+    }
+
+    /** Conteneur de la grille d'indicateurs, sous l'en-tête. */
+    private fun statsGrid(): LinearLayout = content.addPanel().apply {
+        (layoutParams as LinearLayout.LayoutParams).topMargin = dp(16)
     }
 
     private fun openTasks(filter: String) =
@@ -100,19 +109,16 @@ class DashboardActivity : BaseActivity() {
 
     private fun buildEmployee(data: JSONObject) {
         val counts = data.getJSONObject("counts")
-        greeting(formatLongToday())
         val overdue = counts.getInt("overdue")
-        content.addPanel().fillStats(listOf(
+        header(counts.getInt("progress_rate"), "Mon avancement",
+            "${counts.getInt("done")} terminée(s) sur ${counts.getInt("assigned")}",
+            "${counts.getInt("pending_review")} en attente de validation · ${counts.getInt("todo")} à faire")
+        statsGrid().fillStats(listOf(
             Stat("Tâches attribuées", "${counts.getInt("assigned")}") { openTasks("all") },
             Stat("En cours", "${counts.getInt("in_progress")}") { openTasks("in_progress") },
             Stat("Terminées", "${counts.getInt("done")}") { openTasks("done") },
             Stat("En retard", "$overdue", if (overdue > 0) R.color.danger else null) { openTasks("overdue") },
         ), columns = 2)
-
-        content.addSection("Avancement personnel")
-        progressPanel(counts.getInt("progress_rate"),
-            "${counts.getInt("done")} terminée(s) sur ${counts.getInt("assigned")}  ·  " +
-                "${counts.getInt("pending_review")} en attente de validation  ·  ${counts.getInt("todo")} à faire")
 
         content.addSection("Prochaines échéances", "Mes tâches") { openTasks("all") }
         val upcoming = data.getJSONArray("upcoming").mapObjects(Task::fromJson)
@@ -143,10 +149,12 @@ class DashboardActivity : BaseActivity() {
 
     private fun buildManager(data: JSONObject) {
         val counts = data.getJSONObject("counts")
-        greeting("Vue d'ensemble de vos projets en cours")
         val overdue = counts.getInt("overdue")
         val toReview = counts.getInt("pending_deliverables")
-        content.addPanel().fillStats(listOf(
+        header(counts.getInt("global_progress"), "Avancement global",
+            "${counts.getInt("active_projects")} projets actifs · ${counts.getInt("total_tasks")} tâches",
+            "$overdue en retard · $toReview livrable(s) à valider")
+        statsGrid().fillStats(listOf(
             Stat("Projets actifs", "${counts.getInt("active_projects")}") { startActivity(Intent(this, ProjectsActivity::class.java)) },
             Stat("Tâches", "${counts.getInt("total_tasks")}") { openTasks("all") },
             Stat("Terminées", "${counts.getInt("done")}", R.color.status_done) { openTasks("done") },
@@ -156,9 +164,6 @@ class DashboardActivity : BaseActivity() {
                 startActivity(Intent(this, DeliverablesActivity::class.java))
             },
         ), columns = 3)
-
-        content.addSection("Avancement global")
-        progressPanel(counts.getInt("global_progress"), "Moyenne de l'avancement de toutes les tâches des projets non archivés.")
 
         content.addSection("Répartition des tâches par statut")
         statusDistribution(data.getJSONObject("by_status"))
@@ -204,14 +209,6 @@ class DashboardActivity : BaseActivity() {
 
     // ------------------------------------------------------------- Blocs graphiques
 
-    private fun progressPanel(value: Int, caption: String) {
-        val panel = content.addPanel(padding = 16)
-        val row = inflate(panel, R.layout.view_progress)
-        setProgress(row.findViewById(R.id.progress_bar), row.findViewById(R.id.progress_text), value)
-        panel.addView(row)
-        panel.addText(caption, styleSmall = true).setPadding(0, dp(8), 0, 0)
-    }
-
     /** Barre segmentée par statut + légende chiffrée. */
     private fun statusDistribution(byStatus: JSONObject) {
         val panel = content.addPanel(padding = 16)
@@ -219,8 +216,13 @@ class DashboardActivity : BaseActivity() {
         val total = counts.values.sum()
         val bar = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
-            layoutParams = LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, dp(10))
+            layoutParams = LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, dp(12))
             setBackgroundColor(color(R.color.surface_muted))
+            clipToOutline = true
+            background = android.graphics.drawable.GradientDrawable().apply {
+                cornerRadius = dp(6).toFloat()
+                setColor(color(R.color.surface_muted))
+            }
         }
         counts.filterValues { it > 0 }.forEach { (status, count) ->
             bar.addView(View(this).apply {

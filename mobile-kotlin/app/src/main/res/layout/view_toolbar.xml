@@ -11,5 +11,7 @@
         android:layout_height="?attr/actionBarSize"
         android:background="@color/surface" />
 
-    <View style="@style/Divider" />
+    <View
+        android:id="@+id/toolbar_divider"
+        style="@style/Divider" />
 </LinearLayout>

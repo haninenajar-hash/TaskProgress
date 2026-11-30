@@ -25,6 +25,7 @@ class LoginActivity : BaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_login)
+        darkSystemBars(findViewById(R.id.login_sheet))
 
         email = findViewById(R.id.login_email)
         password = findViewById(R.id.login_password)

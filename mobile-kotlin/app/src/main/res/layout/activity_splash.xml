@@ -2,7 +2,7 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/surface"
+    android:background="@color/abyss"
     android:fitsSystemWindows="true"
     android:gravity="center"
     android:orientation="vertical"
@@ -15,21 +15,24 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="18dp"
         android:text="TaskProgress"
-        style="@style/Text.Headline" />
+        android:textColor="@color/white"
+        android:textSize="28sp"
+        android:textStyle="bold" />
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="4dp"
-        android:text="Projets, tâches et livrables"
-        style="@style/Text.Small" />
+        android:text="Vos projets, vos tâches, en temps réel"
+        android:textColor="@color/aqua"
+        android:textSize="14sp" />
 
     <ProgressBar
         android:id="@+id/splash_progress"
         android:layout_width="24dp"
         android:layout_height="24dp"
         android:layout_marginTop="36dp"
-        android:indeterminateTint="@color/accent" />
+        android:indeterminateTint="@color/lagoon" />
 
     <TextView
         android:id="@+id/splash_error"
@@ -37,8 +40,9 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="28dp"
         android:gravity="center"
-        android:visibility="gone"
-        style="@style/Text.Small" />
+        android:textColor="@color/white"
+        android:textSize="13sp"
+        android:visibility="gone" />
 
     <Button
         android:id="@+id/splash_retry"
@@ -54,5 +58,6 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Paramètres du serveur"
+        android:textColor="@color/aqua"
         android:visibility="gone" />
 </LinearLayout>

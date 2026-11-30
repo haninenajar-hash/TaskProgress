@@ -75,8 +75,11 @@ Les alertes d'échéance sont générées par le serveur à la consultation (une
 
 ## Identité visuelle
 
-- Palette restreinte : fond neutre chaud `#F5F5F2`, surfaces blanches, texte `#15191E`, un seul accent vert « pin » `#1D5C52`.
-- Statuts désaturés et toujours accompagnés d'un libellé (pas de couleur seule).
+Maquettes de référence (21 écrans + design system, importables dans Figma) : [design/](../design/README.md).
+
+- Palette « Nature · Bleu » : Abysse `#00334A` (en-têtes, titres), Océan `#007FA9` (couleur principale),
+  Lagon `#82CFD8` (anneaux, sélection), Aqua `#9CD2D5` (avatars), Brume `#CEDDDE` ; fond `#F3F7F7`, surfaces blanches.
+- Rouge `#D64545` et vert `#2E9E6B` réservés aux états (retard, à corriger, erreur / terminée, validé).
+- En-têtes sombres prolongés sous la barre d'état (connexion, tableaux de bord, profil) ; anneau d'avancement.
+- Cartes blanches à bord fin (rayon 16), puces de statut en pilule toujours accompagnées d'un libellé.
 - Typographie IBM Plex Sans (licence OFL), chiffres tabulaires pour les indicateurs.
-- Traits fins à la place des ombres, rayons de 4 px, listes structurées plutôt que grandes cartes.
-- Graphiques uniquement utiles : barre de répartition par statut et barres d'avancement/charge.
