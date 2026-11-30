@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette restreinte : fonds neutres, un seul accent, statuts désaturés -->
+    <color name="background">#FFF5F5F2</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="surface_muted">#FFEDEDE8</color>
+    <color name="line">#FFE1E1DB</color>
+    <color name="line_strong">#FFC9C9C2</color>
+    <color name="ink">#FF15191E</color>
+    <color name="ink_secondary">#FF555C64</color>
+    <color name="ink_tertiary">#FF8A9097</color>
+    <color name="accent">#FF1D5C52</color>
+    <color name="accent_soft">#FFE2EDE9</color>
+    <color name="danger">#FFA6412B</color>
+    <color name="danger_soft">#FFF6E7E3</color>
+    <color name="status_todo">#FF8A9097</color>
+    <color name="status_in_progress">#FF2C62A3</color>
+    <color name="status_pending_review">#FFA36D17</color>
+    <color name="status_to_fix">#FFA6412B</color>
+    <color name="status_done">#FF2E784C</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Android 17+ : nécessaire pour joindre un serveur du réseau local (ou 10.0.2.2 depuis l émulateur) -->
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK" />
+
+    <application
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TaskProgress">
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".LoginActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".DashboardActivity" android:exported="false" />
+        <activity android:name=".ProjectsActivity" android:exported="false" android:windowSoftInputMode="adjustPan" />
+        <activity android:name=".ProjectDetailActivity" android:exported="false" />
+        <activity android:name=".ProjectFormActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".TasksActivity" android:exported="false" android:windowSoftInputMode="adjustPan" />
+        <activity android:name=".TaskDetailActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".TaskFormActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".TaskUpdateActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".DeliverableUploadActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".DeliverablesActivity" android:exported="false" />
+        <activity android:name=".DeliverableReviewActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".TeamActivity" android:exported="false" android:windowSoftInputMode="adjustPan" />
+        <activity android:name=".EmployeeFormActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".RolesActivity" android:exported="false" />
+        <activity android:name=".NotificationsActivity" android:exported="false" />
+        <activity android:name=".ProfileActivity" android:exported="false" />
+        <activity android:name=".HistoryActivity" android:exported="false" />
+        <activity android:name=".SettingsActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+
+        <!-- Partage temporaire d'un livrable téléchargé avec l'application qui l'ouvre -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+
+</manifest>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.textfield.TextInputLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginTop="14dp"
+    android:hint="Commentaire (facultatif)">
+
+    <com.google.android.material.textfield.TextInputEditText
+        android:id="@+id/review_comment_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="top"
+        android:inputType="textMultiLine|textCapSentences"
+        android:minLines="3" />
+</com.google.android.material.textfield.TextInputLayout>

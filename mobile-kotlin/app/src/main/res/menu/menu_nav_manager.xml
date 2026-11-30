@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_home" android:icon="@drawable/ic_dashboard" android:title="Accueil" />
+    <item android:id="@+id/nav_projects" android:icon="@drawable/ic_folder" android:title="Projets" />
+    <item android:id="@+id/nav_tasks" android:icon="@drawable/ic_list" android:title="Tâches" />
+    <item android:id="@+id/nav_validation" android:icon="@drawable/ic_fact_check" android:title="Validation" />
+    <item android:id="@+id/nav_team" android:icon="@drawable/ic_group" android:title="Équipe" />
+</menu>
