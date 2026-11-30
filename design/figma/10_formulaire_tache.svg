@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="900" viewBox="0 0 360 900">
+  <title>Nouvelle tâche</title>
+  <rect x="0" y="0" width="360" height="900" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="360" height="84" fill="#FFFFFF"/>
+  <text x="20" y="19" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#12313F">9:41</text>
+  <rect x="300" y="12" width="3" height="5" fill="#12313F" rx="1"/>
+  <rect x="305" y="9" width="3" height="8" fill="#12313F" rx="1"/>
+  <rect x="310" y="6" width="3" height="11" fill="#12313F" rx="1"/>
+  <rect x="320" y="8" width="22" height="11" fill="none" rx="3" stroke="#12313F" stroke-width="1.4"/>
+  <rect x="322" y="10" width="15" height="7" fill="#12313F" rx="1.5"/>
+  <path transform="translate(16 44) scale(1.0000)" d="M20,11H7.83l5.59,-5.59L12,4l-8,8 8,8 1.41,-1.41L7.83,13H20v-2z" fill="#12313F"/>
+  <text x="56" y="63" font-family="IBM Plex Sans" font-size="20" font-weight="600" fill="#12313F">Nouvelle tâche</text>
+  <line x1="0" y1="84" x2="360" y2="84" stroke="#DCE7E8" stroke-width="1"/>
+  <rect x="16" y="104" width="328" height="56" fill="#FFFFFF" rx="12" stroke="#DCE7E8" stroke-width="1.2"/>
+  <text x="30" y="124" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#5B7480">Titre *</text>
+  <text x="30" y="145" font-family="IBM Plex Sans" font-size="15" font-weight="400" fill="#12313F">Formulaire de dépôt des factures</text>
+  <rect x="16" y="176" width="328" height="88" fill="#FFFFFF" rx="12" stroke="#DCE7E8" stroke-width="1.2"/>
+  <text x="30" y="196" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#5B7480">Description</text>
+  <text x="30" y="217" font-family="IBM Plex Sans" font-size="15" font-weight="400" fill="#12313F">Formulaire avec contrôle du format PDF.</text>
+  <rect x="16" y="280" width="328" height="56" fill="#FFFFFF" rx="12" stroke="#DCE7E8" stroke-width="1.2"/>
+  <text x="30" y="300" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#5B7480">Projet *</text>
+  <text x="30" y="321" font-family="IBM Plex Sans" font-size="15" font-weight="400" fill="#12313F">Portail fournisseurs</text>
+  <path transform="translate(308 297.0) scale(0.9167)" d="M16.59,8.59L12,13.17 7.41,8.59 6,10l6,6 6,-6z" fill="#5B7480"/>
+  <rect x="16" y="352" width="328" height="56" fill="#FFFFFF" rx="12" stroke="#DCE7E8" stroke-width="1.2"/>
+  <text x="30" y="372" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#5B7480">Responsable *</text>
+  <text x="30" y="393" font-family="IBM Plex Sans" font-size="15" font-weight="400" fill="#12313F">Yassine Trabelsi</text>
+  <path transform="translate(308 369.0) scale(0.9167)" d="M16.59,8.59L12,13.17 7.41,8.59 6,10l6,6 6,-6z" fill="#5B7480"/>
+  <text x="16" y="448" font-family="IBM Plex Sans" font-size="14" font-weight="600" fill="#12313F">Priorité</text>
+  <rect x="16" y="460" width="76" height="38" fill="#FFFFFF" rx="12" stroke="#DCE7E8" stroke-width="1"/>
+  <text x="54" y="484" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#12313F" text-anchor="middle">Basse</text>
+  <rect x="100" y="460" width="76" height="38" fill="#FFFFFF" rx="12" stroke="#DCE7E8" stroke-width="1"/>
+  <text x="138" y="484" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#12313F" text-anchor="middle">Moyenne</text>
+  <rect x="184" y="460" width="76" height="38" fill="#00334A" rx="12"/>
+  <text x="222" y="484" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">Haute</text>
+  <rect x="268" y="460" width="76" height="38" fill="#FFFFFF" rx="12" stroke="#DCE7E8" stroke-width="1"/>
+  <text x="306" y="484" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#12313F" text-anchor="middle">Critique</text>
+  <rect x="16" y="516" width="158" height="56" fill="#FFFFFF" rx="12" stroke="#DCE7E8" stroke-width="1.2"/>
+  <text x="30" y="536" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#5B7480">Début</text>
+  <text x="30" y="557" font-family="IBM Plex Sans" font-size="15" font-weight="400" fill="#12313F">30/11/2026</text>
+  <path transform="translate(138 533.0) scale(0.9167)" d="M17,12h-5v5h5v-5zM16,1v2H8V1H6v2H5c-1.11,0 -1.99,0.9 -1.99,2L3,19c0,1.1 0.89,2 2,2h14c1.1,0 2,-0.9 2,-2V5c0,-1.1 -0.9,-2 -2,-2h-1V1h-2zM19,19H5V8h14v11z" fill="#5B7480"/>
+  <rect x="186" y="516" width="158" height="56" fill="#FFFFFF" rx="12" stroke="#DCE7E8" stroke-width="1.2"/>
+  <text x="200" y="536" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#5B7480">Échéance *</text>
+  <text x="200" y="557" font-family="IBM Plex Sans" font-size="15" font-weight="400" fill="#12313F">15/12/2026</text>
+  <path transform="translate(308 533.0) scale(0.9167)" d="M17,12h-5v5h5v-5zM16,1v2H8V1H6v2H5c-1.11,0 -1.99,0.9 -1.99,2L3,19c0,1.1 0.89,2 2,2h14c1.1,0 2,-0.9 2,-2V5c0,-1.1 -0.9,-2 -2,-2h-1V1h-2zM19,19H5V8h14v11z" fill="#5B7480"/>
+  <rect x="16" y="588" width="328" height="56" fill="#FFFFFF" rx="12" stroke="#DCE7E8" stroke-width="1.2"/>
+  <text x="30" y="608" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#5B7480">Livrables attendus</text>
+  <text x="30" y="629" font-family="IBM Plex Sans" font-size="15" font-weight="400" fill="#12313F">Rapport PDF</text>
+  <text x="20" y="661" font-family="IBM Plex Sans" font-size="11.5" font-weight="400" fill="#5B7480">Ce que l'employé devra déposer.</text>
+  <rect x="16" y="820" width="328" height="52" fill="#007FA9" rx="14"/>
+  <text x="180.0" y="851.5" font-family="IBM Plex Sans" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Créer et attribuer</text>
+</svg>

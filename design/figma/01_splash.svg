@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="780" viewBox="0 0 360 780">
+  <title>Splash</title>
+  <rect x="0" y="0" width="360" height="780" fill="#00334A"/>
+  <text x="20" y="19" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#FFFFFF">9:41</text>
+  <rect x="300" y="12" width="3" height="5" fill="#FFFFFF" rx="1"/>
+  <rect x="305" y="9" width="3" height="8" fill="#FFFFFF" rx="1"/>
+  <rect x="310" y="6" width="3" height="11" fill="#FFFFFF" rx="1"/>
+  <rect x="320" y="8" width="22" height="11" fill="none" rx="3" stroke="#FFFFFF" stroke-width="1.4"/>
+  <rect x="322" y="10" width="15" height="7" fill="#FFFFFF" rx="1.5"/>
+  <rect x="140.0" y="300" width="80" height="80" fill="#007FA9" rx="24"/>
+  <path transform="translate(158.0 318) scale(1.8333)" d="M12,2C6.48,2 2,6.48 2,12s4.48,10 10,10 10,-4.48 10,-10S17.52,2 12,2zM10,17l-5,-5 1.41,-1.41L10,14.17l7.59,-7.59L19,8l-9,9z" fill="#FFFFFF"/>
+  <text x="180.0" y="420" font-family="IBM Plex Sans" font-size="28" font-weight="600" fill="#FFFFFF" text-anchor="middle">TaskProgress</text>
+  <text x="180.0" y="446" font-family="IBM Plex Sans" font-size="14" font-weight="400" fill="#9CD2D5" text-anchor="middle">Vos projets, vos tâches, en temps réel</text>
+  <circle cx="180.0" cy="640" r="14" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="3"/>
+  <path d="M180.0,626 A14,14 0 0 1 194.0,640" fill="none" stroke="#82CFD8" stroke-width="3" stroke-linecap="round"/>
+</svg>

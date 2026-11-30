@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="1180" viewBox="0 0 360 1180">
+  <title>Design system</title>
+  <rect x="0" y="0" width="360" height="1180" fill="#FFFFFF"/>
+  <text x="24" y="48" font-family="IBM Plex Sans" font-size="22" font-weight="600" fill="#12313F">TaskProgress — Design system</text>
+  <text x="24" y="72" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#5B7480">Palette « Nature · Bleu » + blanc ; rouge et vert réservés aux états.</text>
+  <rect x="24" y="96" width="56" height="72" fill="#CEDDDE" rx="12" stroke="#DCE7E8" stroke-width="1"/>
+  <text x="24" y="186" font-family="IBM Plex Sans" font-size="12" font-weight="600" fill="#12313F">Brume</text>
+  <text x="24" y="201" font-family="IBM Plex Sans" font-size="10.5" font-weight="400" fill="#5B7480">#CEDDDE</text>
+  <rect x="88" y="96" width="56" height="72" fill="#9CD2D5" rx="12"/>
+  <text x="88" y="186" font-family="IBM Plex Sans" font-size="12" font-weight="600" fill="#12313F">Aqua</text>
+  <text x="88" y="201" font-family="IBM Plex Sans" font-size="10.5" font-weight="400" fill="#5B7480">#9CD2D5</text>
+  <rect x="152" y="96" width="56" height="72" fill="#82CFD8" rx="12"/>
+  <text x="152" y="186" font-family="IBM Plex Sans" font-size="12" font-weight="600" fill="#12313F">Lagon</text>
+  <text x="152" y="201" font-family="IBM Plex Sans" font-size="10.5" font-weight="400" fill="#5B7480">#82CFD8</text>
+  <rect x="216" y="96" width="56" height="72" fill="#007FA9" rx="12"/>
+  <text x="216" y="186" font-family="IBM Plex Sans" font-size="12" font-weight="600" fill="#12313F">Océan</text>
+  <text x="216" y="201" font-family="IBM Plex Sans" font-size="10.5" font-weight="400" fill="#5B7480">#007FA9</text>
+  <rect x="280" y="96" width="56" height="72" fill="#00334A" rx="12"/>
+  <text x="280" y="186" font-family="IBM Plex Sans" font-size="12" font-weight="600" fill="#12313F">Abysse</text>
+  <text x="280" y="201" font-family="IBM Plex Sans" font-size="10.5" font-weight="400" fill="#5B7480">#00334A</text>
+  <text x="24" y="222" font-family="IBM Plex Sans" font-size="10.5" font-weight="400" fill="#5B7480">Brume : Fonds légers</text>
+  <text x="184" y="222" font-family="IBM Plex Sans" font-size="10.5" font-weight="400" fill="#5B7480">Aqua : Avatars, accents</text>
+  <text x="24" y="237" font-family="IBM Plex Sans" font-size="10.5" font-weight="400" fill="#5B7480">Lagon : Graphiques, sélection</text>
+  <text x="184" y="237" font-family="IBM Plex Sans" font-size="10.5" font-weight="400" fill="#5B7480">Océan : Couleur principale</text>
+  <text x="24" y="252" font-family="IBM Plex Sans" font-size="10.5" font-weight="400" fill="#5B7480">Abysse : En-têtes, titres</text>
+  <text x="24" y="280" font-family="IBM Plex Sans" font-size="15" font-weight="600" fill="#12313F">États</text>
+  <rect x="24" y="296" width="73.04" height="24" fill="#EAF0F1" rx="12"/>
+  <circle cx="35" cy="308" r="3.5" fill="#4E6875"/>
+  <text x="43" y="312.5" font-family="IBM Plex Sans" font-size="12" font-weight="600" fill="#4E6875">À faire</text>
+  <rect x="105.04" y="296" width="79.76" height="24" fill="#E0F0F6" rx="12"/>
+  <circle cx="116.04" cy="308" r="3.5" fill="#007FA9"/>
+  <text x="124.04" y="312.5" font-family="IBM Plex Sans" font-size="12" font-weight="600" fill="#007FA9">En cours</text>
+  <rect x="192.8" y="296" width="113.36000000000001" height="24" fill="#E4F5F7" rx="12"/>
+  <circle cx="203.8" cy="308" r="3.5" fill="#00687A"/>
+  <text x="211.8" y="312.5" font-family="IBM Plex Sans" font-size="12" font-weight="600" fill="#00687A">En validation</text>
+  <rect x="24" y="330" width="93.2" height="24" fill="#FBEAEA" rx="12"/>
+  <circle cx="35" cy="342" r="3.5" fill="#D64545"/>
+  <text x="43" y="346.5" font-family="IBM Plex Sans" font-size="12" font-weight="600" fill="#D64545">À corriger</text>
+  <rect x="125.2" y="330" width="79.76" height="24" fill="#E3F4EB" rx="12"/>
+  <circle cx="136.2" cy="342" r="3.5" fill="#2E9E6B"/>
+  <text x="144.2" y="346.5" font-family="IBM Plex Sans" font-size="12" font-weight="600" fill="#2E9E6B">Terminée</text>
+  <rect x="24" y="376" width="150" height="40" fill="#E3F4EB" rx="10"/>
+  <text x="40" y="401" font-family="IBM Plex Sans" font-size="12" font-weight="600" fill="#2E9E6B">Succès #2E9E6B</text>
+  <rect x="186" y="376" width="150" height="40" fill="#FBEAEA" rx="10"/>
+  <text x="202" y="401" font-family="IBM Plex Sans" font-size="12" font-weight="600" fill="#D64545">Erreur #D64545</text>
+  <text x="24" y="452" font-family="IBM Plex Sans" font-size="15" font-weight="600" fill="#12313F">Typographie — IBM Plex Sans</text>
+  <text x="24" y="486" font-family="IBM Plex Sans" font-size="24" font-weight="600" fill="#12313F">Titre écran 24 / 600</text>
+  <text x="24" y="520" font-family="IBM Plex Sans" font-size="16" font-weight="600" fill="#12313F">Titre carte 16 / 600</text>
+  <text x="24" y="554" font-family="IBM Plex Sans" font-size="14" font-weight="400" fill="#12313F">Texte 14 / 400</text>
+  <text x="24" y="588" font-family="IBM Plex Sans" font-size="12" font-weight="500" fill="#12313F">Légende 12 / 500</text>
+  <text x="24" y="640" font-family="IBM Plex Sans" font-size="15" font-weight="600" fill="#12313F">Composants</text>
+  <rect x="24" y="656" width="150" height="52" fill="#007FA9" rx="14"/>
+  <text x="99.0" y="687.5" font-family="IBM Plex Sans" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Principal</text>
+  <rect x="186" y="656" width="150" height="52" fill="#FFFFFF" rx="14" stroke="#DCE7E8" stroke-width="1.4"/>
+  <text x="261.0" y="687.5" font-family="IBM Plex Sans" font-size="15" font-weight="600" fill="#007FA9" text-anchor="middle">Secondaire</text>
+  <rect x="24" y="726" width="312" height="56" fill="#FFFFFF" rx="12" stroke="#DCE7E8" stroke-width="1.2"/>
+  <text x="38" y="746" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#5B7480">Adresse e-mail</text>
+  <text x="38" y="767" font-family="IBM Plex Sans" font-size="15" font-weight="400" fill="#12313F">yassine.trabelsi@…</text>
+  <rect x="24" y="796" width="312" height="56" fill="#FFFFFF" rx="12" stroke="#D64545" stroke-width="1.2"/>
+  <text x="38" y="816" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#D64545">Mot de passe</text>
+  <text x="38" y="837" font-family="IBM Plex Sans" font-size="15" font-weight="400" fill="#5B7480"></text>
+  <path transform="translate(300 813.0) scale(0.9167)" d="M12,4.5C7,4.5 2.73,7.61 1,12c1.73,4.39 6,7.5 11,7.5s9.27,-3.11 11,-7.5c-1.73,-4.39 -6,-7.5 -11,-7.5zM12,17c-2.76,0 -5,-2.24 -5,-5s2.24,-5 5,-5 5,2.24 5,5 -2.24,5 -5,5zM12,9c-1.66,0 -3,1.34 -3,3s1.34,3 3,3 3,-1.34 3,-3 -1.34,-3 -3,-3z" fill="#5B7480"/>
+  <text x="28" y="869" font-family="IBM Plex Sans" font-size="11.5" font-weight="400" fill="#D64545">Le mot de passe est obligatoire.</text>
+  <rect x="24" y="890" width="312" height="92" fill="#FFFFFF" rx="16" stroke="#DCE7E8" stroke-width="1"/>
+  <text x="40" y="918" font-family="IBM Plex Sans" font-size="16" font-weight="600" fill="#12313F">Carte</text>
+  <text x="40" y="940" font-family="IBM Plex Sans" font-size="12.5" font-weight="400" fill="#5B7480">Fond blanc, bord 1 px #DCE7E8, rayon 16</text>
+  <rect x="40" y="958" width="230" height="6" fill="#E3ECED" rx="3.0"/>
+  <rect x="40" y="958" width="138.0" height="6" fill="#007FA9" rx="3.0"/>
+  <text x="318" y="964" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#12313F" text-anchor="end">60 %</text>
+  <text x="24" y="1018" font-family="IBM Plex Sans" font-size="12" font-weight="400" fill="#5B7480">Rayons : boutons et champs 12–14 · cartes 16 · puces 12</text>
+  <text x="24" y="1038" font-family="IBM Plex Sans" font-size="12" font-weight="400" fill="#5B7480">Espacements : marges 16 · entre cartes 12 · sections 24</text>
+  <text x="24" y="1058" font-family="IBM Plex Sans" font-size="12" font-weight="400" fill="#5B7480">Fond d'écran #F3F7F7 · traits #DCE7E8 · texte #12313F / #5B7480</text>
+  <circle cx="280" cy="1110" r="30" fill="none" stroke="#00334A" stroke-opacity="0.12" stroke-width="8"/>
+  <path d="M280,1080 A30,30 0 1 1 262.37,1134.27" fill="none" stroke="#007FA9" stroke-width="8" stroke-linecap="round"/>
+  <text x="280" y="1115" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#12313F" text-anchor="middle">60 %</text>
+  <text x="24" y="1115" font-family="IBM Plex Sans" font-size="12" font-weight="400" fill="#5B7480">Anneau d'avancement (tableaux de bord)</text>
+</svg>

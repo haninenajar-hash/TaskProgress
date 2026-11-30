@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="1000" viewBox="0 0 360 1000">
+  <title>Tableau de bord — employé</title>
+  <rect x="0" y="0" width="360" height="1000" fill="#F3F7F7"/>
+  <rect x="0" y="0" width="360" height="250" fill="#00334A"/>
+  <text x="20" y="19" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#FFFFFF">9:41</text>
+  <rect x="300" y="12" width="3" height="5" fill="#FFFFFF" rx="1"/>
+  <rect x="305" y="9" width="3" height="8" fill="#FFFFFF" rx="1"/>
+  <rect x="310" y="6" width="3" height="11" fill="#FFFFFF" rx="1"/>
+  <rect x="320" y="8" width="22" height="11" fill="none" rx="3" stroke="#FFFFFF" stroke-width="1.4"/>
+  <rect x="322" y="10" width="15" height="7" fill="#FFFFFF" rx="1.5"/>
+  <text x="16" y="70" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9CD2D5">Lundi 30 novembre</text>
+  <text x="16" y="98" font-family="IBM Plex Sans" font-size="24" font-weight="600" fill="#FFFFFF">Bonjour, Yassine</text>
+  <circle cx="328" cy="86" r="18" fill="#9CD2D5"/>
+  <text x="328" y="92.48" font-family="IBM Plex Sans" font-size="15.299999999999999" font-weight="600" fill="#00334A" text-anchor="middle">YT</text>
+  <rect x="16" y="124" width="328" height="108" fill="#0A4560" rx="18"/>
+  <circle cx="70" cy="178" r="34" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="9"/>
+  <path d="M70,144 A34,34 0 0 1 70.00,212.00" fill="none" stroke="#82CFD8" stroke-width="9" stroke-linecap="round"/>
+  <text x="70" y="184" font-family="IBM Plex Sans" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">50 %</text>
+  <text x="122" y="160" font-family="IBM Plex Sans" font-size="15" font-weight="600" fill="#FFFFFF">Mon avancement</text>
+  <text x="122" y="182" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9CD2D5">1 terminée sur 4</text>
+  <text x="122" y="204" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9CD2D5">0 en attente de validation</text>
+  <rect x="16" y="264" width="160" height="74" fill="#FFFFFF" rx="14" stroke="#DCE7E8" stroke-width="1"/>
+  <text x="32" y="298" font-family="IBM Plex Sans" font-size="24" font-weight="600" fill="#12313F">4</text>
+  <text x="32" y="321" font-family="IBM Plex Sans" font-size="12.5" font-weight="500" fill="#5B7480">Attribuées</text>
+  <rect x="184" y="264" width="160" height="74" fill="#FFFFFF" rx="14" stroke="#DCE7E8" stroke-width="1"/>
+  <text x="200" y="298" font-family="IBM Plex Sans" font-size="24" font-weight="600" fill="#007FA9">2</text>
+  <text x="200" y="321" font-family="IBM Plex Sans" font-size="12.5" font-weight="500" fill="#5B7480">En cours</text>
+  <rect x="16" y="348" width="160" height="74" fill="#FFFFFF" rx="14" stroke="#DCE7E8" stroke-width="1"/>
+  <text x="32" y="382" font-family="IBM Plex Sans" font-size="24" font-weight="600" fill="#2E9E6B">1</text>
+  <text x="32" y="405" font-family="IBM Plex Sans" font-size="12.5" font-weight="500" fill="#5B7480">Terminée</text>
+  <rect x="184" y="348" width="160" height="74" fill="#FFFFFF" rx="14" stroke="#DCE7E8" stroke-width="1"/>
+  <text x="200" y="382" font-family="IBM Plex Sans" font-size="24" font-weight="600" fill="#D64545">2</text>
+  <text x="200" y="405" font-family="IBM Plex Sans" font-size="12.5" font-weight="500" fill="#5B7480">En retard</text>
+  <text x="16" y="456" font-family="IBM Plex Sans" font-size="16" font-weight="600" fill="#12313F">Prochaines échéances</text>
+  <text x="344" y="456" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#007FA9" text-anchor="end">Mes tâches</text>
+  <rect x="16" y="472" width="328" height="122" fill="#FFFFFF" rx="16" stroke="#DCE7E8" stroke-width="1"/>
+  <text x="32" y="496" font-family="IBM Plex Sans" font-size="10.5" font-weight="600" fill="#5B7480" letter-spacing="0.6">REFONTE DU PORTAIL CLIENT</text>
+  <text x="32" y="518" font-family="IBM Plex Sans" font-size="15.5" font-weight="600" fill="#12313F">Correction des formulaires</text>
+  <rect x="32" y="530" width="93.2" height="24" fill="#FBEAEA" rx="12"/>
+  <circle cx="43" cy="542" r="3.5" fill="#D64545"/>
+  <text x="51" y="546.5" font-family="IBM Plex Sans" font-size="12" font-weight="600" fill="#D64545">À corriger</text>
+  <path transform="translate(190 535) scale(0.6250)" d="M14.4,6L14,4H5v17h2v-7h5.6l0.4,2h7V6z" fill="#007FA9"/>
+  <text x="208" y="547" font-family="IBM Plex Sans" font-size="12.5" font-weight="500" fill="#007FA9">Haute</text>
+  <rect x="32" y="570" width="170" height="6" fill="#E3ECED" rx="3.0"/>
+  <rect x="32" y="570" width="119.0" height="6" fill="#007FA9" rx="3.0"/>
+  <text x="210" y="575" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#12313F">70 %</text>
+  <path transform="translate(280.0 562) scale(0.6250)" d="M11.99,2C6.47,2 2,6.48 2,12s4.47,10 9.99,10C17.52,22 22,17.52 22,12S17.52,2 11.99,2zM12,20c-4.42,0 -8,-3.58 -8,-8s3.58,-8 8,-8 8,3.58 8,8 -3.58,8 -8,8zM12.5,7H11v6l5.25,3.15 0.75,-1.23 -4.5,-2.67z" fill="#D64545"/>
+  <text x="328" y="575" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#D64545" text-anchor="end">+2 j</text>
+  <rect x="16" y="604" width="328" height="122" fill="#FFFFFF" rx="16" stroke="#DCE7E8" stroke-width="1"/>
+  <text x="32" y="628" font-family="IBM Plex Sans" font-size="10.5" font-weight="600" fill="#5B7480" letter-spacing="0.6">APPLICATION DE SUIVI LOGISTIQUE</text>
+  <text x="32" y="650" font-family="IBM Plex Sans" font-size="15.5" font-weight="600" fill="#12313F">Module de géolocalisation</text>
+  <rect x="32" y="662" width="79.76" height="24" fill="#E0F0F6" rx="12"/>
+  <circle cx="43" cy="674" r="3.5" fill="#007FA9"/>
+  <text x="51" y="678.5" font-family="IBM Plex Sans" font-size="12" font-weight="600" fill="#007FA9">En cours</text>
+  <path transform="translate(190 667) scale(0.6250)" d="M14.4,6L14,4H5v17h2v-7h5.6l0.4,2h7V6z" fill="#D64545"/>
+  <text x="208" y="679" font-family="IBM Plex Sans" font-size="12.5" font-weight="500" fill="#D64545">Critique</text>
+  <rect x="32" y="702" width="170" height="6" fill="#E3ECED" rx="3.0"/>
+  <rect x="32" y="702" width="51.0" height="6" fill="#007FA9" rx="3.0"/>
+  <text x="210" y="707" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#12313F">30 %</text>
+  <path transform="translate(280.0 694) scale(0.6250)" d="M11.99,2C6.47,2 2,6.48 2,12s4.47,10 9.99,10C17.52,22 22,17.52 22,12S17.52,2 11.99,2zM12,20c-4.42,0 -8,-3.58 -8,-8s3.58,-8 8,-8 8,3.58 8,8 -3.58,8 -8,8zM12.5,7H11v6l5.25,3.15 0.75,-1.23 -4.5,-2.67z" fill="#D64545"/>
+  <text x="328" y="707" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#D64545" text-anchor="end">+1 j</text>
+  <rect x="16" y="736" width="328" height="122" fill="#FFFFFF" rx="16" stroke="#DCE7E8" stroke-width="1"/>
+  <text x="32" y="760" font-family="IBM Plex Sans" font-size="10.5" font-weight="600" fill="#5B7480" letter-spacing="0.6">REFONTE DU PORTAIL CLIENT</text>
+  <text x="32" y="782" font-family="IBM Plex Sans" font-size="15.5" font-weight="600" fill="#12313F">Intégration du tableau de bord</text>
+  <rect x="32" y="794" width="73.04" height="24" fill="#EAF0F1" rx="12"/>
+  <circle cx="43" cy="806" r="3.5" fill="#4E6875"/>
+  <text x="51" y="810.5" font-family="IBM Plex Sans" font-size="12" font-weight="600" fill="#4E6875">À faire</text>
+  <path transform="translate(190 799) scale(0.6250)" d="M14.4,6L14,4H5v17h2v-7h5.6l0.4,2h7V6z" fill="#5B7480"/>
+  <text x="208" y="811" font-family="IBM Plex Sans" font-size="12.5" font-weight="500" fill="#5B7480">Moyenne</text>
+  <rect x="32" y="834" width="170" height="6" fill="#E3ECED" rx="3.0"/>
+  <text x="210" y="839" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#12313F">0 %</text>
+  <path transform="translate(245.0 826) scale(0.6250)" d="M11.99,2C6.47,2 2,6.48 2,12s4.47,10 9.99,10C17.52,22 22,17.52 22,12S17.52,2 11.99,2zM12,20c-4.42,0 -8,-3.58 -8,-8s3.58,-8 8,-8 8,3.58 8,8 -3.58,8 -8,8zM12.5,7H11v6l5.25,3.15 0.75,-1.23 -4.5,-2.67z" fill="#5B7480"/>
+  <text x="328" y="839" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#5B7480" text-anchor="end">Dans 12 j</text>
+  <rect x="0" y="928" width="360" height="72" fill="#FFFFFF"/>
+  <line x1="0" y1="928" x2="360" y2="928" stroke="#DCE7E8" stroke-width="1"/>
+  <rect x="8.0" y="938" width="56" height="30" fill="#E4F5F7" rx="15"/>
+  <path transform="translate(24.0 941) scale(1.0000)" d="M3,13h8V3H3v10zM3,21h8v-6H3v6zM13,21h8V11h-8v10zM13,3v6h8V3h-8z" fill="#00334A"/>
+  <text x="36.0" y="985" font-family="IBM Plex Sans" font-size="11.5" font-weight="600" fill="#00334A" text-anchor="middle">Accueil</text>
+  <path transform="translate(96.0 941) scale(1.0000)" d="M10,4H4c-1.1,0 -1.99,0.9 -1.99,2L2,18c0,1.1 0.9,2 2,2h16c1.1,0 2,-0.9 2,-2V8c0,-1.1 -0.9,-2 -2,-2h-8l-2,-2z" fill="#5B7480"/>
+  <text x="108.0" y="985" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#5B7480" text-anchor="middle">Projets</text>
+  <path transform="translate(168.0 941) scale(1.0000)" d="M3,13h2v-2H3v2zM3,17h2v-2H3v2zM3,9h2V7H3v2zM7,13h14v-2H7v2zM7,17h14v-2H7v2zM7,7v2h14V7H7z" fill="#5B7480"/>
+  <text x="180.0" y="985" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#5B7480" text-anchor="middle">Mes tâches</text>
+  <path transform="translate(240.0 941) scale(1.0000)" d="M12,22c1.1,0 2,-0.9 2,-2h-4c0,1.1 0.89,2 2,2zM18,16v-5c0,-3.07 -1.64,-5.64 -4.5,-6.32V4c0,-0.83 -0.67,-1.5 -1.5,-1.5s-1.5,0.67 -1.5,1.5v0.68C7.63,5.36 6,7.92 6,11v5l-2,2v1h16v-1l-2,-2z" fill="#5B7480"/>
+  <text x="252.0" y="985" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#5B7480" text-anchor="middle">Alertes</text>
+  <circle cx="264.0" cy="942" r="8" fill="#D64545"/>
+  <text x="264.0" y="945.5" font-family="IBM Plex Sans" font-size="9.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">3</text>
+  <path transform="translate(312.0 941) scale(1.0000)" d="M12,12c2.21,0 4,-1.79 4,-4s-1.79,-4 -4,-4 -4,1.79 -4,4 1.79,4 4,4zM12,14c-2.67,0 -8,1.34 -8,4v2h16v-2c0,-2.66 -5.33,-4 -8,-4z" fill="#5B7480"/>
+  <text x="324.0" y="985" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#5B7480" text-anchor="middle">Profil</text>
+  <rect x="126.0" y="992" width="108" height="4" fill="#12313F" rx="2" opacity="0.25"/>
+</svg>

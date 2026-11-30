@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="820" viewBox="0 0 360 820">
+  <title>Historique d'activité</title>
+  <rect x="0" y="0" width="360" height="820" fill="#F3F7F7"/>
+  <rect x="0" y="0" width="360" height="84" fill="#FFFFFF"/>
+  <text x="20" y="19" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#12313F">9:41</text>
+  <rect x="300" y="12" width="3" height="5" fill="#12313F" rx="1"/>
+  <rect x="305" y="9" width="3" height="8" fill="#12313F" rx="1"/>
+  <rect x="310" y="6" width="3" height="11" fill="#12313F" rx="1"/>
+  <rect x="320" y="8" width="22" height="11" fill="none" rx="3" stroke="#12313F" stroke-width="1.4"/>
+  <rect x="322" y="10" width="15" height="7" fill="#12313F" rx="1.5"/>
+  <path transform="translate(16 44) scale(1.0000)" d="M20,11H7.83l5.59,-5.59L12,4l-8,8 8,8 1.41,-1.41L7.83,13H20v-2z" fill="#12313F"/>
+  <text x="56" y="63" font-family="IBM Plex Sans" font-size="20" font-weight="600" fill="#12313F">Historique</text>
+  <line x1="0" y1="84" x2="360" y2="84" stroke="#DCE7E8" stroke-width="1"/>
+  <line x1="36" y1="128" x2="36" y2="648" stroke="#DCE7E8" stroke-width="2"/>
+  <circle cx="36" cy="128" r="8" fill="#FFFFFF" stroke="#2E9E6B" stroke-width="3"/>
+  <rect x="60" y="108" width="284" height="90" fill="#FFFFFF" rx="14" stroke="#DCE7E8" stroke-width="1"/>
+  <text x="76" y="134" font-family="IBM Plex Sans" font-size="14" font-weight="600" fill="#12313F">Statut : Terminée</text>
+  <rect x="76" y="144" width="174.4" height="22" fill="#F3F7F7" rx="11"/>
+  <text x="84" y="159" font-family="IBM Plex Sans" font-size="12" font-weight="500" fill="#2E9E6B">En validation → Terminée</text>
+  <text x="76" y="186" font-family="IBM Plex Sans" font-size="12" font-weight="400" fill="#5B7480">Sami Ben Ali · à l'instant</text>
+  <circle cx="36" cy="232" r="8" fill="#FFFFFF" stroke="#2E9E6B" stroke-width="3"/>
+  <rect x="60" y="212" width="284" height="90" fill="#FFFFFF" rx="14" stroke="#DCE7E8" stroke-width="1"/>
+  <text x="76" y="238" font-family="IBM Plex Sans" font-size="14" font-weight="600" fill="#12313F">Livrable rapport_conges_v2.pdf v…</text>
+  <rect x="76" y="248" width="141.4" height="22" fill="#F3F7F7" rx="11"/>
+  <text x="84" y="263" font-family="IBM Plex Sans" font-size="12" font-weight="500" fill="#2E9E6B">En attente → Validé</text>
+  <text x="76" y="290" font-family="IBM Plex Sans" font-size="12" font-weight="400" fill="#5B7480">Sami Ben Ali · à l'instant</text>
+  <circle cx="36" cy="336" r="8" fill="#FFFFFF" stroke="#007FA9" stroke-width="3"/>
+  <rect x="60" y="316" width="284" height="90" fill="#FFFFFF" rx="14" stroke="#DCE7E8" stroke-width="1"/>
+  <text x="76" y="342" font-family="IBM Plex Sans" font-size="14" font-weight="600" fill="#12313F">Livrable rapport_conges_v2.pdf d…</text>
+  <rect x="76" y="352" width="75.4" height="22" fill="#F3F7F7" rx="11"/>
+  <text x="84" y="367" font-family="IBM Plex Sans" font-size="12" font-weight="500" fill="#007FA9">Version 2</text>
+  <text x="76" y="394" font-family="IBM Plex Sans" font-size="12" font-weight="400" fill="#5B7480">Yassine Trabelsi · il y a 3 min</text>
+  <circle cx="36" cy="440" r="8" fill="#FFFFFF" stroke="#007FA9" stroke-width="3"/>
+  <rect x="60" y="420" width="284" height="90" fill="#FFFFFF" rx="14" stroke="#DCE7E8" stroke-width="1"/>
+  <text x="76" y="446" font-family="IBM Plex Sans" font-size="14" font-weight="600" fill="#12313F">Avancement : 95 %</text>
+  <rect x="76" y="456" width="88.60000000000001" height="22" fill="#F3F7F7" rx="11"/>
+  <text x="84" y="471" font-family="IBM Plex Sans" font-size="12" font-weight="500" fill="#007FA9">60 % → 95 %</text>
+  <text x="76" y="498" font-family="IBM Plex Sans" font-size="12" font-weight="400" fill="#5B7480">Yassine Trabelsi · il y a 5 min</text>
+  <circle cx="36" cy="544" r="8" fill="#FFFFFF" stroke="#D64545" stroke-width="3"/>
+  <rect x="60" y="524" width="284" height="90" fill="#FFFFFF" rx="14" stroke="#DCE7E8" stroke-width="1"/>
+  <text x="76" y="550" font-family="IBM Plex Sans" font-size="14" font-weight="600" fill="#12313F">Correction demandée</text>
+  <rect x="76" y="560" width="227.20000000000002" height="22" fill="#F3F7F7" rx="11"/>
+  <text x="84" y="575" font-family="IBM Plex Sans" font-size="12" font-weight="500" fill="#D64545">En attente → Correction demandée</text>
+  <text x="76" y="602" font-family="IBM Plex Sans" font-size="12" font-weight="400" fill="#5B7480">Sami Ben Ali · il y a 2 h</text>
+  <circle cx="36" cy="648" r="8" fill="#FFFFFF" stroke="#00334A" stroke-width="3"/>
+  <rect x="60" y="628" width="284" height="90" fill="#FFFFFF" rx="14" stroke="#DCE7E8" stroke-width="1"/>
+  <text x="76" y="654" font-family="IBM Plex Sans" font-size="14" font-weight="600" fill="#12313F">Tâche créée et attribuée</text>
+  <rect x="76" y="664" width="227.20000000000002" height="22" fill="#F3F7F7" rx="11"/>
+  <text x="84" y="679" font-family="IBM Plex Sans" font-size="12" font-weight="500" fill="#00334A">Formulaire de dépôt des factures</text>
+  <text x="76" y="706" font-family="IBM Plex Sans" font-size="12" font-weight="400" fill="#5B7480">Sami Ben Ali · hier</text>
+</svg>

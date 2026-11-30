@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="1010" viewBox="0 0 360 1010">
+  <title>Examiner le livrable</title>
+  <rect x="0" y="0" width="360" height="1010" fill="#F3F7F7"/>
+  <rect x="0" y="0" width="360" height="84" fill="#FFFFFF"/>
+  <text x="20" y="19" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#12313F">9:41</text>
+  <rect x="300" y="12" width="3" height="5" fill="#12313F" rx="1"/>
+  <rect x="305" y="9" width="3" height="8" fill="#12313F" rx="1"/>
+  <rect x="310" y="6" width="3" height="11" fill="#12313F" rx="1"/>
+  <rect x="320" y="8" width="22" height="11" fill="none" rx="3" stroke="#12313F" stroke-width="1.4"/>
+  <rect x="322" y="10" width="15" height="7" fill="#12313F" rx="1.5"/>
+  <path transform="translate(16 44) scale(1.0000)" d="M20,11H7.83l5.59,-5.59L12,4l-8,8 8,8 1.41,-1.41L7.83,13H20v-2z" fill="#12313F"/>
+  <text x="56" y="63" font-family="IBM Plex Sans" font-size="20" font-weight="600" fill="#12313F">Examiner le livrable</text>
+  <line x1="0" y1="84" x2="360" y2="84" stroke="#DCE7E8" stroke-width="1"/>
+  <text x="16" y="118" font-family="IBM Plex Sans" font-size="11" font-weight="600" fill="#5B7480" letter-spacing="0.8">PORTAIL FOURNISSEURS</text>
+  <text x="16" y="142" font-family="IBM Plex Sans" font-size="16" font-weight="600" fill="#12313F">Formulaire de dépôt des factures</text>
+  <text x="16" y="162" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#007FA9">Voir la tâche</text>
+  <rect x="16" y="180" width="328" height="168" fill="#FFFFFF" rx="16" stroke="#DCE7E8" stroke-width="1"/>
+  <rect x="32" y="196" width="44" height="44" fill="#FBEAEA" rx="12"/>
+  <text x="54" y="223" font-family="IBM Plex Sans" font-size="11.5" font-weight="600" fill="#D64545" text-anchor="middle">PDF</text>
+  <text x="90" y="213" font-family="IBM Plex Sans" font-size="14.5" font-weight="600" fill="#12313F">rapport_conges_v2.pdf</text>
+  <text x="90" y="232" font-family="IBM Plex Sans" font-size="12" font-weight="400" fill="#5B7480">v2 · 640 o · Yassine Trabelsi</text>
+  <rect x="32" y="252" width="296" height="40" fill="#F3F7F7" rx="10"/>
+  <text x="44" y="277" font-family="IBM Plex Sans" font-size="12.5" font-weight="400" fill="#12313F">« Version corrigée : contrôle de taille ajouté. »</text>
+  <rect x="32" y="304" width="296" height="36" fill="#FFFFFF" rx="14" stroke="#DCE7E8" stroke-width="1.4"/>
+  <path transform="translate(89.75 311.0) scale(0.9167)" d="M19,9h-4V3H9v6H5l7,7 7,-7zM5,18v2h14v-2H5z" fill="#007FA9"/>
+  <text x="194.0" y="327.5" font-family="IBM Plex Sans" font-size="15" font-weight="600" fill="#007FA9" text-anchor="middle">Ouvrir le document</text>
+  <text x="16" y="386" font-family="IBM Plex Sans" font-size="16" font-weight="600" fill="#12313F">Décision</text>
+  <rect x="16" y="402" width="328" height="70" fill="#E3F4EB" rx="14" stroke="#2E9E6B" stroke-width="1.6"/>
+  <circle cx="40" cy="437" r="9" fill="#FFFFFF" stroke="#2E9E6B" stroke-width="2"/>
+  <circle cx="40" cy="437" r="4.5" fill="#2E9E6B"/>
+  <text x="62" y="433" font-family="IBM Plex Sans" font-size="14.5" font-weight="600" fill="#2E9E6B">Valider le livrable</text>
+  <text x="62" y="453" font-family="IBM Plex Sans" font-size="12" font-weight="400" fill="#5B7480">La tâche passe « Terminée » (100 %).</text>
+  <rect x="16" y="482" width="328" height="70" fill="#FFFFFF" rx="14" stroke="#DCE7E8" stroke-width="1"/>
+  <circle cx="40" cy="517" r="9" fill="#FFFFFF" stroke="#DCE7E8" stroke-width="2"/>
+  <text x="62" y="513" font-family="IBM Plex Sans" font-size="14.5" font-weight="600" fill="#12313F">Demander une correction</text>
+  <text x="62" y="533" font-family="IBM Plex Sans" font-size="12" font-weight="400" fill="#5B7480">L'employé dépose une nouvelle version.</text>
+  <rect x="16" y="562" width="328" height="70" fill="#FFFFFF" rx="14" stroke="#DCE7E8" stroke-width="1"/>
+  <circle cx="40" cy="597" r="9" fill="#FFFFFF" stroke="#DCE7E8" stroke-width="2"/>
+  <text x="62" y="593" font-family="IBM Plex Sans" font-size="14.5" font-weight="600" fill="#12313F">Refuser le livrable</text>
+  <text x="62" y="613" font-family="IBM Plex Sans" font-size="12" font-weight="400" fill="#5B7480">La tâche repasse « À corriger ».</text>
+  <rect x="16" y="652" width="328" height="88" fill="#FFFFFF" rx="12" stroke="#DCE7E8" stroke-width="1.2"/>
+  <text x="30" y="672" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#5B7480">Commentaire (facultatif)</text>
+  <text x="30" y="693" font-family="IBM Plex Sans" font-size="15" font-weight="400" fill="#12313F">Validé, merci.</text>
+  <rect x="16" y="930" width="328" height="52" fill="#2E9E6B" rx="14"/>
+  <text x="180.0" y="961.5" font-family="IBM Plex Sans" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Enregistrer la décision</text>
+</svg>

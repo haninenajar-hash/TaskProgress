@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="860" viewBox="0 0 360 860">
+  <title>Nouveau projet</title>
+  <rect x="0" y="0" width="360" height="860" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="360" height="84" fill="#FFFFFF"/>
+  <text x="20" y="19" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#12313F">9:41</text>
+  <rect x="300" y="12" width="3" height="5" fill="#12313F" rx="1"/>
+  <rect x="305" y="9" width="3" height="8" fill="#12313F" rx="1"/>
+  <rect x="310" y="6" width="3" height="11" fill="#12313F" rx="1"/>
+  <rect x="320" y="8" width="22" height="11" fill="none" rx="3" stroke="#12313F" stroke-width="1.4"/>
+  <rect x="322" y="10" width="15" height="7" fill="#12313F" rx="1.5"/>
+  <path transform="translate(16 44) scale(1.0000)" d="M20,11H7.83l5.59,-5.59L12,4l-8,8 8,8 1.41,-1.41L7.83,13H20v-2z" fill="#12313F"/>
+  <text x="56" y="63" font-family="IBM Plex Sans" font-size="20" font-weight="600" fill="#12313F">Nouveau projet</text>
+  <line x1="0" y1="84" x2="360" y2="84" stroke="#DCE7E8" stroke-width="1"/>
+  <rect x="16" y="104" width="328" height="56" fill="#FFFFFF" rx="12" stroke="#DCE7E8" stroke-width="1.2"/>
+  <text x="30" y="124" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#5B7480">Nom du projet *</text>
+  <text x="30" y="145" font-family="IBM Plex Sans" font-size="15" font-weight="400" fill="#12313F">Portail fournisseurs</text>
+  <rect x="16" y="176" width="328" height="88" fill="#FFFFFF" rx="12" stroke="#DCE7E8" stroke-width="1.2"/>
+  <text x="30" y="196" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#5B7480">Description</text>
+  <text x="30" y="217" font-family="IBM Plex Sans" font-size="15" font-weight="400" fill="#12313F">Dépôt et suivi des factures</text>
+  <rect x="16" y="280" width="158" height="56" fill="#FFFFFF" rx="12" stroke="#DCE7E8" stroke-width="1.2"/>
+  <text x="30" y="300" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#5B7480">Début *</text>
+  <text x="30" y="321" font-family="IBM Plex Sans" font-size="15" font-weight="400" fill="#12313F">30/11/2026</text>
+  <path transform="translate(138 297.0) scale(0.9167)" d="M17,12h-5v5h5v-5zM16,1v2H8V1H6v2H5c-1.11,0 -1.99,0.9 -1.99,2L3,19c0,1.1 0.89,2 2,2h14c1.1,0 2,-0.9 2,-2V5c0,-1.1 -0.9,-2 -2,-2h-1V1h-2zM19,19H5V8h14v11z" fill="#5B7480"/>
+  <rect x="186" y="280" width="158" height="56" fill="#FFFFFF" rx="12" stroke="#DCE7E8" stroke-width="1.2"/>
+  <text x="200" y="300" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#5B7480">Fin *</text>
+  <text x="200" y="321" font-family="IBM Plex Sans" font-size="15" font-weight="400" fill="#12313F">20/01/2027</text>
+  <path transform="translate(308 297.0) scale(0.9167)" d="M17,12h-5v5h5v-5zM16,1v2H8V1H6v2H5c-1.11,0 -1.99,0.9 -1.99,2L3,19c0,1.1 0.89,2 2,2h14c1.1,0 2,-0.9 2,-2V5c0,-1.1 -0.9,-2 -2,-2h-1V1h-2zM19,19H5V8h14v11z" fill="#5B7480"/>
+  <rect x="16" y="352" width="328" height="56" fill="#FFFFFF" rx="12" stroke="#DCE7E8" stroke-width="1.2"/>
+  <text x="30" y="372" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#5B7480">Statut</text>
+  <text x="30" y="393" font-family="IBM Plex Sans" font-size="15" font-weight="400" fill="#12313F">Actif</text>
+  <path transform="translate(308 369.0) scale(0.9167)" d="M16.59,8.59L12,13.17 7.41,8.59 6,10l6,6 6,-6z" fill="#5B7480"/>
+  <text x="16" y="448" font-family="IBM Plex Sans" font-size="14" font-weight="600" fill="#12313F">Membres</text>
+  <text x="16" y="468" font-family="IBM Plex Sans" font-size="12" font-weight="400" fill="#5B7480">Les tâches ne peuvent être attribuées qu'aux membres.</text>
+  <rect x="16" y="484" width="160.48000000000002" height="34" fill="#E4F5F7" rx="17" stroke="#007FA9" stroke-width="1.2"/>
+  <path transform="translate(26 492) scale(0.7500)" d="M9,16.17L4.83,12l-1.42,1.41L9,19 21,7l-1.41,-1.41z" fill="#007FA9"/>
+  <text x="48" y="506" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#00334A">Yassine Trabelsi</text>
+  <rect x="184.48000000000002" y="484" width="131.36" height="34" fill="#E4F5F7" rx="17" stroke="#007FA9" stroke-width="1.2"/>
+  <path transform="translate(194.48000000000002 492) scale(0.7500)" d="M9,16.17L4.83,12l-1.42,1.41L9,19 21,7l-1.41,-1.41z" fill="#007FA9"/>
+  <text x="216.48000000000002" y="506" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#00334A">Karim Haddad</text>
+  <rect x="16" y="528" width="131.36" height="34" fill="#FFFFFF" rx="17" stroke="#DCE7E8" stroke-width="1.2"/>
+  <text x="32" y="550" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#12313F">Amira Gharbi</text>
+  <rect x="155.36" y="528" width="124.08000000000001" height="34" fill="#FFFFFF" rx="17" stroke="#DCE7E8" stroke-width="1.2"/>
+  <text x="171.36" y="550" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#12313F">Nour Jebali</text>
+  <rect x="16" y="780" width="328" height="52" fill="#007FA9" rx="14"/>
+  <text x="180.0" y="811.5" font-family="IBM Plex Sans" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Créer le projet</text>
+</svg>
